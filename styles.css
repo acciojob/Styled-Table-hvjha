@@ -1,1 +1,40 @@
 /* your code */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #333333;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #2878d0;
+    color: white;
+    padding: 12px;
+    border: 1px solid #dddddd;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eaf2f8;
+}
+
+tbody tr:hover {
+    background-color: #d6eaf8;
+}
